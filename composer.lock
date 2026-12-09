@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "82d57deb644a4a43bd207e675c6f3588",
+    "content-hash": "638a14252750f8d6e2ead914bcb12374",
     "packages": [
         {
             "name": "composer/installers",
@@ -217,20 +217,20 @@
         },
         {
             "name": "johnpbloch/wordpress",
-            "version": "7.1.5",
+            "version": "7.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/johnpbloch/wordpress.git",
-                "reference": "d732c0a26efaf0d99f9e2cff633113c35fb535f5"
+                "reference": "9a6410a9e5762f97cfcd8d0f4f2f76f6c41e089e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/johnpbloch/wordpress/zipball/d732c0a26efaf0d99f9e2cff633113c35fb535f5",
-                "reference": "d732c0a26efaf0d99f9e2cff633113c35fb535f5",
+                "url": "https://api.github.com/repos/johnpbloch/wordpress/zipball/9a6410a9e5762f97cfcd8d0f4f2f76f6c41e089e",
+                "reference": "9a6410a9e5762f97cfcd8d0f4f2f76f6c41e089e",
                 "shasum": ""
             },
             "require": {
-                "johnpbloch/wordpress-core": "7.1.5",
+                "johnpbloch/wordpress-core": "7.2.0",
                 "johnpbloch/wordpress-core-installer": "^1.0 || ^2.0",
                 "php": ">=7.0.0"
             },
@@ -259,21 +259,21 @@
                 "issues": "https://core.trac.wordpress.org/",
                 "source": "https://core.trac.wordpress.org/browser"
             },
-            "time": "2026-11-18T18:01:50+00:00",
-            "published-time": "2026-11-18T18:02:00+00:00"
+            "time": "2026-12-08T23:41:52+00:00",
+            "published-time": "2026-12-08T23:42:01+00:00"
         },
         {
             "name": "johnpbloch/wordpress-core",
-            "version": "7.1.5",
+            "version": "7.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/johnpbloch/wordpress-core.git",
-                "reference": "153623a271706b442dfc66e2159820e834737c0d"
+                "reference": "83338cbb5e64ddc692824805ae2099bf5ed19314"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/johnpbloch/wordpress-core/zipball/153623a271706b442dfc66e2159820e834737c0d",
-                "reference": "153623a271706b442dfc66e2159820e834737c0d",
+                "url": "https://api.github.com/repos/johnpbloch/wordpress-core/zipball/83338cbb5e64ddc692824805ae2099bf5ed19314",
+                "reference": "83338cbb5e64ddc692824805ae2099bf5ed19314",
                 "shasum": ""
             },
             "require": {
@@ -281,7 +281,7 @@
                 "php": ">=7.4"
             },
             "provide": {
-                "wordpress/core-implementation": "7.1.5"
+                "wordpress/core-implementation": "7.2.0"
             },
             "type": "wordpress-core",
             "notification-url": "https://packagist.org/downloads/",
@@ -308,8 +308,8 @@
                 "source": "https://core.trac.wordpress.org/browser",
                 "wiki": "https://codex.wordpress.org/"
             },
-            "time": "2026-11-18T18:01:43+00:00",
-            "published-time": "2026-11-18T18:01:59+00:00"
+            "time": "2026-12-08T23:41:45+00:00",
+            "published-time": "2026-12-08T23:41:58+00:00"
         },
         {
             "name": "johnpbloch/wordpress-core-installer",
