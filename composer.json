@@ -37,7 +37,7 @@
     }
   ],
   "require": {
-    "composer/installers": "2.3.0",
+    "composer/installers": "2.4.0",
     "vlucas/phpdotenv": "5.8.1",
     "johnpbloch/wordpress": "7.2.0",
     "oscarotero/env": "v2.1.1",
