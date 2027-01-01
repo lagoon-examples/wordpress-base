@@ -44,7 +44,7 @@
     "wpackagist-theme/twentytwentyfive": "1.5"
   },
   "require-dev": {
-    "squizlabs/php_codesniffer": "4.0.4"
+    "squizlabs/php_codesniffer": "4.0.5"
   },
   "extra": {
     "installer-paths": {
